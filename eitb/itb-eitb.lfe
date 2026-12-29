@@ -25,7 +25,7 @@
 (defmodule itb-eitb
   (export (main 1)))
 
-(defmacro EITB-LFE-VERSION () "0.9.6")
+(defmacro EITB-LFE-VERSION () "0.9.7")
 
 (defun main (args)
   (erlang:halt (dispatch args)))
